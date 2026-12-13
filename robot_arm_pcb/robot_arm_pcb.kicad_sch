@@ -1,0 +1,124 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7269e066-806d-4a37-9b6b-5b9cc2c505dc")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 31.75 26.67)
+		(size 29.21 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "53481a20-e1e9-485f-8e7d-ab8ebe640be7")
+		(property "Sheetname" "STM32F103CBT6"
+			(at 31.75 25.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "STM32F103CBT6.kicad_sch"
+			(at 31.75 57.7346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "robot_arm_pcb"
+				(path "/7269e066-806d-4a37-9b6b-5b9cc2c505dc"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 73.66 26.67)
+		(size 29.21 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7f6a0b4d-d18b-46ef-9f98-581fd3065f42")
+		(property "Sheetname" "Power"
+			(at 73.66 25.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 73.66 57.7346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "robot_arm_pcb"
+				(path "/7269e066-806d-4a37-9b6b-5b9cc2c505dc"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "SW-SMD_L3.9-W3.0-P4.45.kicad_mod")
+			(type other)
+			(data |KLUv/WCQBdUPADaYTCAQtRtqMciGt9gvQzdpBfVg91GABK71EpdxTSsiAEgi4EMAQgBBAO0b6Ng7
+				x/0jf82n4zy58f+NgIC8FgYHljGwfo/zjy1BGXU0dtL9YmMXvSyzUgszE9SaaBgUbWI0xeX88+3a
+				PxAXemKWzrRsQjXpsX9C/OnLoLFn0OY62kHfDUmJWVo7Zwc7m8exbdtLXo79YNjFzr9513kEaJ3P
+				0+Q1u9ZKa/+NTSA4GpcP+hbbvw17W9XJl2LJBgS1Xa2KSoT9G/s3x22bux/Oc54otrUc6LHlhVE7
+				26q0mv34fo7toPdRh8NVq0NGNfX4BjIg/e+H2Pp3tyxLpFHs99x1IfVhEUXQS5vMSqtHVcj+uZzM
+				WbRwYlQokYsFIjEJqP58zsllHmcGLEFtlaDVUC3scFUMe1KgkTEzQzPBSElT1KwBMIrQTNY2cAIO
+				LN8szSwNWnYoUK5BrpElI7+RYARQP5XnNEam+aU1nmfmA1rymbLrueKw4QY8794iMc4GLPDKZR+I
+				lxwJ0QYRW0pXg8VkhJddl1MQYoT2Cf5IWSKtNAvobwbwIMl0kRkq0SCFv8KihTDLd3J9z2dz5uBJ
+				pgu0tLl5DbHH1oGxc6s7/Txi3RsGU7PZqkIqYBfxRNYU29stEcT3loXXYueWBNDwCtIHnNXSVEx9
+				br0q|
+			)
+			(checksum "84944CD44F80CB5F25A75AF61AE25F74")
+		)
+	)
+)

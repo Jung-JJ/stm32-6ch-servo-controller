@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "STM32F103CBT6") (type "KiCad") (uri "${KIPRJMOD}/exlibrary/ul_STM32F103CBT6/KiCADv6/2026-11-20_08-55-46.kicad_sym") (options "") (descr ""))
+	(lib (name "SN65HVD230DR") (type "KiCad") (uri "${KIPRJMOD}/exlibrary/ul_SN65HVD230DR/KiCADv6/2026-11-20_14-25-51.kicad_sym") (options "") (descr ""))
+	(lib (name "LM5148RGYR") (type "KiCad") (uri "${KIPRJMOD}/exlibrary/ul_LM5148RGYR/KiCADv6/2026-11-21_11-18-38.kicad_sym") (options "") (descr ""))
+	(lib (name "AZ1117CH-3-3TRG1") (type "KiCad") (uri "${KIPRJMOD}/exlibrary/ul_AZ1117CH-3-3TRG1/KiCADv6/2026-11-26_06-52-06.kicad_sym") (options "") (descr ""))
+	(lib (name "SL50P06D") (type "KiCad") (uri "${KIPRJMOD}/exlibrary/SL50P06D/SL50P06D.kicad_sym") (options "") (descr ""))
+	(lib (name "JMSL0606AG") (type "KiCad") (uri "${KIPRJMOD}/exlibrary/JMSL0606AG/JMSL0606AG.kicad_sym") (options "") (descr ""))
+	(lib (name "C318884") (type "KiCad") (uri "${KIPRJMOD}/exlibrary/C318884/C318884.kicad_sym") (options "") (descr ""))
+)
